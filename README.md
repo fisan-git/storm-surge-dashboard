@@ -1,7 +1,5 @@
-# Storm Surge Risk GIS Dashboard
+# 🌊 Storm Surge Risk GIS Dashboard
 <div align="center">
-
-# 🌊 Storm Surge Vulnerability GIS Dashboard
 
 [![GitHub Stars](https://img.shields.io/github/stars/fisan-git/storm-surge-dashboard?style=for-the-badge&color=yellow)](https://github.com/fisan-git/storm-surge-dashboard/stargazers)
 
