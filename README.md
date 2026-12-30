@@ -1,4 +1,15 @@
 # Storm Surge Risk GIS Dashboard
+<div align="center">
+
+# 🌊 Storm Surge Vulnerability GIS Dashboard
+
+[![GitHub Stars](https://img.shields.io/github/stars/fisan-git/storm-surge-dashboard?style=for-the-badge&color=yellow)](https://github.com/fisan-git/storm-surge-dashboard/stargazers)
+
+[![GitHub Forks](https://img.shields.io/github/forks/fisan-git/storm-surge-dashboard?style=for-the-badge&color=blue)](https://github.com/fisan-git/storm-surge-dashboard/forks)
+
+[![Repository Visitors](https://hits.sh/github.com/fisan-git/storm-surge-dashboard.svg?label=Visitors&color=green&style=for-the-badge)](https://hits.sh/github.com/fisan-git/storm-surge-dashboard/)
+
+</div>
 
 An interactive web-based GIS dashboard for analyzing storm surge vulnerability in low-lying coastal areas. Built on peer-reviewed research and advanced spatial analysis methodologies.
 
